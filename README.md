@@ -39,6 +39,7 @@
 - [ ] 使用前后一致的字体，行距与文字间距
 - [ ] 使用 Grammarly 或其他语法检查工具检查拼写
 - [ ] 使用 PDF 格式并且保持一页篇幅，简历命名方式为 “姓名_岗位.pdf”
+- [ ] 使用单栏 ATS 友好模板（Markdown / LaTeX / Plaintext）与谈薪邮件脚本：[Tivrin ATS Resume & Negotiation Templates](https://github.com/Tivrin/ats-resume-and-negotiation-templates) · 在线评估：[ATS Resume Score](https://tivrin.com/tools/resume-score) / [AI JD Match](https://tivrin.com/tools/jd-match)
 
 
 ## <a name="English">English</a>
